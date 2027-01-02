@@ -1045,3 +1045,42 @@ html:not(.portfolio-ready){scroll-behavior:auto}
  .clip-start{transition:left .17s ease-out}
  .onset-tint{transition:background-color .16s}
 }
+
+/* Optical clamp · 5 mm concept */
+.clamp .optic-media .optical-cad img{scale:1;object-position:50% 50%}
+.clamp .clamp-intro figcaption{line-height:1.5;color:var(--secondary);font-size:.91rem}
+.clamp .motion-test strong{min-width:5.6ch;font-size:1rem}
+.clamp .motion-test .lift-value{bottom:7%;right:7%;gap:2px}
+.clamp .motion-test .tip-travel{font:clamp(.81rem,1.1vw,1rem)/1.6 var(--mono);margin-top:5px;color:#ffab83}
+.clamp .motion-test .lift-value>span:first-child{font-size:clamp(.86rem,1.12vw,1.02rem)}
+.clamp .reference-gauge text{font-family:var(--mono)}
+.clamp #machining{border-top:1px solid var(--line)}
+.clamp .process-review{grid-template-columns:minmax(0,48fr) minmax(0,44fr);gap:8%}
+.clamp .cut-view .choices{margin:0;border-bottom:1px solid var(--line);justify-content:center;gap:36px}
+.clamp .cut-view .choices button{font-size:1rem;font-weight:700;padding:12px 0}
+.cut-view .pane{border-radius:0 0 10px 10px;background:#e8edeb;overflow:hidden;outline-offset:4px}
+.cut-view .pane>svg{display:block;width:100%;height:auto;background-image:linear-gradient(#1a3e5108 1px,transparent 1px),linear-gradient(90deg,#1a3e5108 1px,transparent 1px);background-size:24px 24px}
+.cut-view .pane>p{padding:16px 5%;font-size:.96rem;line-height:1.53;min-height:5.15em;background:#dfe6e3;color:#36443f}
+.cut-view svg text{font:21px var(--mono);letter-spacing:-.025em;fill:#172e38}
+.cut-view svg .cut-size{font:700 25px Inter,sans-serif;fill:#733316;paint-order:stroke;stroke:#ffdfc6;stroke-width:7}
+.cut-view svg .gauge-size{paint-order:stroke;stroke:#bce5ee;stroke-width:7}
+.cut-view .lc-stock{fill:#c1ccd0;stroke:#243c48;stroke-width:2.6}
+.cut-view .lc-guide,.cut-view .lc-axis{fill:none;stroke:#394e5a;stroke-width:1.85}
+.cut-view .lc-axis{stroke-dasharray:15 6 3 6;stroke-width:1.35}
+.cut-view circle{fill:#de4d15}
+.cut-view .fit-ring{fill:#bce5ee;stroke:#337b92;stroke-width:2.6}
+@media(max-width:830px){
+ .clamp .process-review{grid-template-columns:1fr;gap:24px}
+ .clamp .process-review .story{grid-row:1}
+ .clamp .local{gap:clamp(12px,3vw,23px)}
+}
+@media(max-width:600px){
+ .clamp .subnav a{font-size:.835rem}
+ .clamp .subnav .wrap{gap:12px}
+ .clamp .subnav .all span{display:none}
+ .clamp .motion-test .lift-value{right:5%;bottom:6%}
+ .clamp .motion-test .lift-value span{font-size:.76rem}
+ .clamp .optic-media .choices{gap:18px}
+ .clamp .motion-test figcaption{gap:9px}
+ .clamp .motion-test .lift-value>span:first-child{font-size:.77rem}
+}

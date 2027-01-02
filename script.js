@@ -373,13 +373,17 @@ document.querySelectorAll('.vena .compare').forEach(box => {
   }
   for(const lab of all(document,'[data-motion]')){
     const angle=lab.querySelector('input');
+    // Shortest CAD distance from moving jaw to seated gauge at each 0.25 degree pose.
+    const gaps=[0.0, 0.113201, 0.225768, 0.337373, 0.44743, 0.55479, 0.656998, 0.756755, 0.857246, 0.958407, 1.060178, 1.162506, 1.265345, 1.368652, 1.472387, 1.576517, 1.681011, 1.785839, 1.890976, 1.996398, 2.102084, 2.208014, 2.31417, 2.420535, 2.527095];
     function render(){
       const a=Number(angle.value),rad=a*Math.PI/180;
       lab.querySelector('.swing').setAttribute('transform','rotate('+(-a)+' 334 182)');
       lab.querySelector('strong').textContent=a+'°';
       const delta=26*Math.sin(rad)+1.8*(1-Math.cos(rad));
-      lab.querySelector('output').value=delta.toFixed(2)+' mm';
-      angle.setAttribute('aria-valuetext',a+(a===1?' degree':' degrees')+', '+delta.toFixed(2)+' millimetres of tip rise');
+      const gap=gaps[Math.round(a*4)].toFixed(2);
+      lab.querySelector('output').value=gap+' mm';
+      lab.querySelector('.tip-travel').textContent='Tip rise '+delta.toFixed(2)+' mm';
+      angle.setAttribute('aria-valuetext',a+(a===1?' degree':' degrees')+', '+gap+' millimetres of clearance');
     }
     angle.addEventListener('input',render);render();
   }

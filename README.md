@@ -10,7 +10,7 @@ Copy the contents of this folder into the publishing directory of the personal p
 
 - `index.html` contains the introduction, assembly viewer, featured work and experience.
 - `cardioscope.html` contains the mechanical and electrical revisions, interactive fit review, memory changes and a comparison of Python and on-device results.
-- `clamp.html` contains interactive upper and lower jaw drawings, the hinge clearance check and the zoom test.
+- `clamp.html` contains interactive drawings of both jaws, the 5 mm concept, a hinge slider, a cutter access check and the original bench result.
 - `verification.html` contains the four bench test principles and 510(k) report workflow.
 - `vena.html` covers microangioscope video processing and filter evaluation.
 - `expression.html` covers AI Best Expression for Photo Rescues on the HUAWEI nova 13 Series.
@@ -22,7 +22,7 @@ Copy the contents of this folder into the publishing directory of the personal p
 
 CardioScope was a University of Waterloo Group 45 capstone. The interactive assembly reconstructs selected parts from the housing STEP and nominal chestpiece and faceplate drawings. The electronics, surface finishes, screen waveform and exploded spacing are illustrative. The assembly photo, SolidWorks views, app screens and benchmark poster document the team prototype. The fit review describes proposed verification. The portfolio includes no native CAD files.
 
-The clamp page uses a workbench rendering and a CAD assembly view. The STEP models describe the jaws alone. The 1 mm lens diameter and 2× zoom come from the bench setup. The CAD check samples seven relative positions of the jaws and excludes the pivot pin and lens. The drawings are nominal review copies with selected dimensions, unsuitable for fabricating from directly.
+The optical clamp page shows a rendering of a 5 mm CAD concept. The clearance check uses a cylindrical gauge at 25 hinge positions. The 2× zoom result came from the original bench fixture. The drawings show nominal dimensions for design review. Before publishing, confirm you have permission to share the mechanism and drawings. When replacing an older site, remove any obsolete clamp assets as well.
 
 Vena Medical examples distinguish the training photograph from the actual microangioscope frames. Peak signal-to-noise ratio refers to validation pairs with a known clean target.
 
